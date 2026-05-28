@@ -6,11 +6,12 @@ cd "C:\Program Files\MySQL\MySQL Server 8.0\bin"
 mysqld --datadir="C:\Program Data\MySQL\MySQL Server 8.0\Data" --skip-grant-tables --shared-memory
 
 
-"C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe" -u root
 ```
 # segunda terminal como administrador
 
 ```
+"C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe" -u root
+
 
 -- 1. Recargar los privilegios para habilitar la edición de usuarios
 FLUSH PRIVILEGES;
